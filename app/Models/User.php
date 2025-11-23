@@ -21,6 +21,7 @@ class User extends Authenticatable
         'name',
         'email',
         'password',
+        'role',
     ];
 
     /**
@@ -44,5 +45,13 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
         ];
+    }
+
+    /**
+     * Define the default roles available for users.
+     */
+    public static function getAvailableRoles(): array
+    {
+        return ['admin', 'user', 'maintainer'];
     }
 }

@@ -15,11 +15,19 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
+        // Cria usuários com papéis aleatórios
+        User::factory()->create([
+            'name' => 'Admin Example',
+            'email' => 'admin@example.com',
+            'role' => 'admin', // Define explicitamente como administrador
+        ]);
 
         User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+            'name' => 'Maintainer Example',
+            'email' => 'maintainer@example.com',
+            'role' => 'maintainer', // Define explicitamente como maintainer
         ]);
+
+        User::factory(10)->create(); // Outros usuários com papéis aleatórios
     }
 }
