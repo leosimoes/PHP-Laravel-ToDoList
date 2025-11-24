@@ -98,7 +98,7 @@ php artisan db:seed
 
 
 ## Implementação do projeto
-- Tempo total gasto (aproximado): 12 horas, distribuídas em 4 dias. 
+- Tempo total gasto (aproximado): 15 horas, distribuídas em 4 dias. 
 
 - Algumas escolhas (de tecnologias) foram feitas pelo escopo do projeto ser um desafio focado na 
 implementação de código, e não um projeto real e robusto com grande carga de trabalho:
