@@ -9,7 +9,7 @@ use Illuminate\Routing\Controller;
 class StaticPagesController  extends Controller
 {
     public function home() {
-        return view('home');
+        return view('statics.home');
     }
 
 }

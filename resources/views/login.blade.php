@@ -1,5 +1,5 @@
 <x-layout>
     <x-header/>
-    <x-authenticate-form/>
+    <x-form-login/>
     <x-footer/>
 </x-layout>
