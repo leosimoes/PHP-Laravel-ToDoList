@@ -1,6 +1,14 @@
 # ToDo List em PHP, Laravel e Tailwind CSS
 
-## Instruções de como rodar o projeto
+## Sumário
+- Instruções de como executar o projeto
+- Tecnologias usadas
+- Implementação do projeto
+- Resultados do projeto
+- Exemplo de execução
+
+
+## Instruções de como executar o projeto
 O Laravel Herd:
 - disponivel para Windows e MacOS;
 - inclui PHP, Composer, Node.js e SQLite;
@@ -100,7 +108,7 @@ implementação de código, e não um projeto real e robusto com grande carga de
     projeto. 
   * Laravel Herd facilitou muito a instalação dos requisitos no sistema operacional Windows.
   * O idioma da nomenclatura foi o inglês porque o código foi feito de acordo com as minha experiências anteriores com 
-    os cursos que eu assiti, com a documentação oficial do Laravel e do Tailwind CSS, e pelo auxílio da JetBrains AI 
+    os cursos que eu assisti, com a documentação oficial do Laravel e do Tailwind CSS, e pelo auxílio da JetBrains AI 
     Assistant.
   * O id ser incremental serviu para facilitar a identificação de instâncias e rotas.
 
@@ -118,11 +126,38 @@ implementação de código, e não um projeto real e robusto com grande carga de
 
 
 ## Resultados do projeto
-- A aplicação tem as páginas
+- A aplicação tem as páginas:
   * Inicial em "/"
   * Login em "/login"
-  * Não encontrada para qualquer rota não mapeada
+  * "Não encontrada" para qualquer rota não mapeada
   * Lista de Tasks em "/tasks"
-  * Criação de Tasks em "/tasks/create"
-  * Exibição da Tasks com determinado id em "/tasks/{id}"
-  * Edição da Tasks com determinado id em "/tasks/{id}/edit"
+  * Criação de Task em "/tasks/create"
+  * Exibição da Task com determinado id em "/tasks/{id}"
+  * Edição da Task com determinado id em "/tasks/{id}/edit"
+  * Exclusão de Tasks por clique na opção nas páginas de Exibição da Task e Edição da Task
+
+
+## Exemplo de execução
+Os dados se login e senha a seguir são usados apenas para teste e demonstração e não devem ser usados em ambiente de 
+produção.
+
+| Login (e-mail)          | Senha     |
+|-------------------------|-----------|
+| admin@todolist.com      | senhaadm  |
+| usuario@todolist.com    | senhauser |
+| mantenedor@todolist.com | senhamnt  |
+
+![app-1](./docs/image-08-app-1.png)
+
+![app-2](./docs/image-09-app-2.png)
+
+![app-3](./docs/image-10-app-3.png)
+
+![app-4](./docs/image-11-app-4.png)
+
+![app-6](./docs/image-13-app-6.png)
+
+![app-5](./docs/image-12-app-5.png)
+
+![app-7](./docs/image-14-app-7.png)
+
