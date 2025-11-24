@@ -54,7 +54,16 @@ php artisan key:generate
 php artisan migrate
 ```
 
-9 -Execute o Laravel Herd, vá na aba de Sites, clique em "+ Add", "Link existing project", "Next", 
+9 - Popule o banco de dados
+```
+php artisan db:seed
+```
+
+![dbseed](docs/image-06-db-seed.png)
+
+![db-select-users](./docs/image-07-db-select-users.png)
+
+10 -Execute o Laravel Herd, vá na aba de Sites, clique em "+ Add", "Link existing project", "Next", 
   selecione o diretório do projeto descompactado e abra a URL do projeto (http://php-laravel-todolist.test/).
 
 ![LaravelHerd-02](./docs/image-03-LaravelHerd-02.png)
